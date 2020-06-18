@@ -10,6 +10,8 @@ Welcome to the GopLE wiki!
 
 - [Windows 平台安装 MongoDB](https://www.runoob.com/mongodb/mongodb-window-install.html)
 
+**如果不在自己机器上安装mongodb，可以考虑使用cloud mongodb**
+
 #### emoji out-of-the-box experience
 
 - https://emojipedia.org/
