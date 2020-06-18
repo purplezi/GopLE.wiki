@@ -4,6 +4,12 @@ Welcome to the GopLE wiki!
 
 - https://shimo.im/docs/j3jT8HT3RxGpWtRd/ 《方案提交设计》，可复制链接后用石墨文档 App 或小程序打开
 
+# MongoDB
+
+## Install
+
+- [Windows 平台安装 MongoDB](https://www.runoob.com/mongodb/mongodb-window-install.html)
+
 #### emoji out-of-the-box experience
 
 - https://emojipedia.org/
